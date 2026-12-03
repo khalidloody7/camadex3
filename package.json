@@ -1,0 +1,1 @@
+{"name":"camadex-studio","version":"2.0.0","private":true,"engines":{"node":">=18"},"scripts":{"dev":"node server.cjs","start":"node server.cjs","reset-password":"node server.cjs --reset-password"}}
