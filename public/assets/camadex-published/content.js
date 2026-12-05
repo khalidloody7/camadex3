@@ -303,7 +303,7 @@ const siteDefaults = {
       },
       "project": "",
       "image": {
-        "shared": "assets/camadex-published/40ba40eb-17a2-43a3-8e33-313d9cfa08e6.png",
+        "shared": "assets/camadex-published/d3fb1ed3-2ce6-4eaa-8fad-6bd48955817b.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -911,7 +911,7 @@ const siteDefaults = {
         }
       },
       "logo": {
-        "shared": "assets/camadex-published/2b511363-c580-49fd-bae5-ee210aa4d66a.png",
+        "shared": "assets/camadex-published/06b29d57-67c0-4cc2-a49c-80b2822b576d.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -1116,7 +1116,7 @@ const siteDefaults = {
           "en": ""
         }
       },
-      "visible": true
+      "visible": false
     },
     {
       "id": "safar",
@@ -1180,7 +1180,7 @@ const siteDefaults = {
           "en": ""
         }
       },
-      "visible": false
+      "visible": true
     }
   ],
   "about": {
