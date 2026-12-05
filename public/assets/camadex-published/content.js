@@ -549,7 +549,7 @@ const siteDefaults = {
         "en": "Create a brand identity that sets you apart and keeps you top-of-mind for your customers. We build a comprehensive brand identity—from logo design, color palettes, and typography to defining your communication style and visual aesthetic—giving your business a professional persona that reflects its core values ​​and leaves a lasting impression."
       },
       "image": {
-        "shared": "assets/camadex-published/f54566c9-a9d3-42e2-a129-513bb3ecba74.png",
+        "shared": "assets/camadex-published/4888b4a0-2bb8-4874-9690-a4030e4b6fb5.webp",
         "ar": "",
         "fr": "",
         "en": "",
