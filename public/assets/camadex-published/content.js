@@ -987,7 +987,7 @@ const siteDefaults = {
       "href": "https://amar-store-11.atacloud261.workers.dev/",
       "visible": true,
       "gallery": true,
-      "menu": false,
+      "menu": true,
       "rank": 10
     },
     {
@@ -1180,7 +1180,7 @@ const siteDefaults = {
           "en": ""
         }
       },
-      "visible": true
+      "visible": false
     }
   ],
   "about": {
