@@ -40,7 +40,7 @@ const siteDefaults = {
     "startLink": "@whatsapp",
     "featured": "exeron",
     "desktop": {
-      "shared": "assets/camadex-published/68f80993-0041-4496-80bf-e561e19ce482.png",
+      "shared": "assets/camadex-published/b74a80ee-745c-414d-871b-2c7ce43e0aec.webp",
       "ar": "",
       "fr": "",
       "en": "",
@@ -51,7 +51,7 @@ const siteDefaults = {
       }
     },
     "mobile": {
-      "shared": "assets/camadex-published/91bbb5c6-f9aa-4a7c-b3f4-307ca9fd5ce0.jpg",
+      "shared": "assets/camadex-published/4e739cad-ab2a-491c-8b80-45583d8727d6.webp",
       "ar": "",
       "fr": "",
       "en": "",
@@ -171,7 +171,7 @@ const siteDefaults = {
       },
       "project": "exeron",
       "image": {
-        "shared": "assets/camadex-published/31201e36-d764-4edd-8da8-f872e118b126.png",
+        "shared": "assets/camadex-published/2f8cd41d-8755-4cb8-99cc-ded7762c32b6.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -193,7 +193,7 @@ const siteDefaults = {
       },
       "project": "terra",
       "image": {
-        "shared": "",
+        "shared": "assets/camadex-published/0d0e9ea3-e709-44c1-b95f-9dd4a72f97a4.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -251,28 +251,6 @@ const siteDefaults = {
       "visible": true
     },
     {
-      "id": "de6ddd7d-c32d-48f7-a0dd-cfedbe20bcc3",
-      "name": {
-        "ar": "MB Agency",
-        "fr": "MB Agency",
-        "en": "MB Agency"
-      },
-      "project": "",
-      "image": {
-        "shared": "assets/camadex-published/79ea68f4-5fc5-4423-a1fc-188320d85612.jpg",
-        "ar": "",
-        "fr": "",
-        "en": "",
-        "alt": {
-          "ar": "",
-          "fr": "",
-          "en": ""
-        }
-      },
-      "href": "",
-      "visible": true
-    },
-    {
       "id": "32bd9b94-a65e-4344-91ba-b6e5073c37b0",
       "name": {
         "ar": "AMAR",
@@ -281,7 +259,7 @@ const siteDefaults = {
       },
       "project": "",
       "image": {
-        "shared": "assets/camadex-published/21cfbaa1-688b-4484-ba9d-8a4bbefe0954.jpg",
+        "shared": "assets/camadex-published/d8273274-0031-492f-be40-f5997f7ba2bd.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -325,7 +303,7 @@ const siteDefaults = {
       },
       "project": "",
       "image": {
-        "shared": "assets/camadex-published/0bd1202b-c51c-4dd8-994a-bcf8a0c955a8.png",
+        "shared": "assets/camadex-published/6b71972d-d8f2-4fa2-b470-85badb4fced0.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -442,7 +420,7 @@ const siteDefaults = {
         "en": "Digital platforms that allow companies and merchants to showcase their products and services online, while enabling customers to browse, search for, and compare items, add them to a shopping cart, and complete purchases electronically. They also provide tools for managing products, pricing, inventory, orders, and sales operations."
       },
       "image": {
-        "shared": "assets/camadex-published/41a10197-ed24-4e42-9b6d-a1c7fee30bbe.png",
+        "shared": "assets/camadex-published/a75273a9-232a-429c-a938-ec8a8f4ef3fb.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -614,7 +592,7 @@ const siteDefaults = {
         "en": "It is a set of marketing strategies and activities that rely on digital channels and technologies to promote products and services, reach a target audience, attract potential customers, and convert them into actual customers—all while measuring campaign performance and analyzing results to improve marketing returns."
       },
       "image": {
-        "shared": "assets/camadex-published/a145ac4f-9818-4be9-978a-6cd4916d2aa3.png",
+        "shared": "assets/camadex-published/e82d3a88-1a3d-49fe-82ac-3dc252fb1d89.png",
         "ar": "",
         "fr": "",
         "en": "",
@@ -692,7 +670,7 @@ const siteDefaults = {
         "en": "Online store"
       },
       "image": {
-        "shared": "assets/camadex-published/71c4a973-ff7f-45fe-be95-5073416b5545.png",
+        "shared": "assets/camadex-published/5993ac8a-86a6-4d87-87b2-cd7d99713ce7.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -744,7 +722,7 @@ const siteDefaults = {
         "en": "Airline Agency"
       },
       "image": {
-        "shared": "assets/camadex-published/61765873-f7d8-4c84-bf5c-4bb1bbd97014.png",
+        "shared": "assets/camadex-published/df651484-782f-4aa3-8fc9-da80a87e5aba.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -900,7 +878,7 @@ const siteDefaults = {
       },
       "category": "web",
       "image": {
-        "shared": "assets/camadex-published/6e606b61-268e-461b-914d-f62ea9009248.png",
+        "shared": "assets/camadex-published/43f954e5-3eed-4d07-81d0-c5b6574b82a5.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -911,7 +889,7 @@ const siteDefaults = {
         }
       },
       "logo": {
-        "shared": "assets/camadex-published/06b29d57-67c0-4cc2-a49c-80b2822b576d.webp",
+        "shared": "assets/camadex-published/1c98fe0b-9f45-45ec-a584-8cd36d1ea3c9.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -952,7 +930,7 @@ const siteDefaults = {
       },
       "category": "store",
       "image": {
-        "shared": "assets/camadex-published/6eabf9ca-b74d-497a-a123-4c4005cf4512.png",
+        "shared": "assets/camadex-published/661f8b7f-e0f5-49c7-b283-dfadad053048.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -963,7 +941,7 @@ const siteDefaults = {
         }
       },
       "logo": {
-        "shared": "assets/camadex-published/ceac00a8-557f-4293-a1a2-466d09bfbd2e.jpg",
+        "shared": "assets/camadex-published/cbec58db-fa97-4c72-a113-c5727938c603.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -1004,7 +982,7 @@ const siteDefaults = {
       },
       "category": "web",
       "image": {
-        "shared": "assets/camadex-published/8dfcb1c9-fb4c-48a4-a8da-8e87b38a1ef5.png",
+        "shared": "assets/camadex-published/0ba3daa1-aa41-4a68-81e7-cd158d2f4261.webp",
         "ar": "",
         "fr": "",
         "en": "",
@@ -1015,7 +993,7 @@ const siteDefaults = {
         }
       },
       "logo": {
-        "shared": "assets/camadex-published/0c3f3096-cf96-4461-9204-600e7c58d5c5.png",
+        "shared": "assets/camadex-published/b7d20759-1ed7-441e-96ae-65d75fff3ca8.webp",
         "ar": "",
         "fr": "",
         "en": "",
